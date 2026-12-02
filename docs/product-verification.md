@@ -246,3 +246,31 @@ Amazon.co.jp の商品ページをアプリ内ブラウザ（専用タブ）で�
 ### 修正（2026-12-03 レビュー対応）
 
 - pokopo wet mini は Amazon の表示商品名にメーカー名・型番がないため、記事では amazon を "search" に変更し、公式ページ（itsuwa.co.jp/product/pet-pokopowet/）を official に設定した。B0DXDZTJ3W は参考値。
+
+## 追加確認（2026-12-03、執筆担当: 停電時の自動トイレ・コードレス自動給水器）
+
+### Amazon（給水器は新規）
+
+| 商品名 | 結果 | ASIN | 価格（確認時） | 根拠 |
+|---|---|---|---|---|
+| PETLIBRO Dockstream 2（コードレス） | 確認済み | B0FDMXHHSC | ¥13,166 | 販売元 PETLIBRO 公式ストア。在庫あり・カートあり。タイトルに「PETLIBRO … Dockstream 2」（型番表記なし）。パンくず ペット用品›猫›餌やり・水やり用品›給水器。別ASIN B0FDKSLLLM（PLWF116、¥16,999）もあるが未使用 |
+| Xiaomi スマートペット給水機2 | 確認済み | B0DP6MYX5Y | ¥4,857 | 販売元 Xiaomi Official。在庫あり・カートあり。公式の型番は MJCWYSJ03（mi.com/jp 仕様ページ）、Amazon タイトルに型番なし |
+| エレコム サイレントアクア PET-WD03WH | 不採用（"search"） | B0DF9ZCSDK | 表示¥4,480（公式標準価格は¥9,471） | タイトルに型番あり。ただしカートボタンなし・在庫表示なし（#availability が「在庫状況について」のみ）。表示価格も公式と大きく食い違う |
+| 交換フィルター（PETLIBRO 4枚入り B0FBRBXBH9、エレコム PET-WD03FT5 5枚入り B0DFB2ZLC5） | 検索結果の表示のみ（商品ページ未確認） | — | ¥1,619／¥1,680 | 記事ではPETLIBROのみ試算に使用（「商品ページ未確認」と明記）。エレコムは公式標準価格¥2,101を使用 |
+
+### メーカー公式で確認した値（2026-12-03）
+
+| 項目 | 値 | 出どころ |
+|---|---|---|
+| エレコム PET-WD03WH | 標準価格¥9,471、約2.5L、リチウムイオン3.6V/5200mAh、満充電からタイミングモード（約30分に1回約20秒）で約3か月、充電約8時間・約500回、トレイに常時約100mL（停電時に飲める）、消費電力最大5W、約760g、保証1年、ケージ内使用不可、電池残量低下でバッテリーランプ赤点滅 | elecom.co.jp/products/PET-WD03WH.html |
+| エレコム PET-WD03FT5 | 5枚入り標準価格¥2,101（税込）、約3週間ごとに交換 | elecom.co.jp/products/PET-WD03FT5.html |
+| PETLIBRO Dockstream 2 | 3L、5200mAh、最大30日（1匹・センサー水流・満充電、1日30回×45秒）、充電7〜8時間（使用中は最大10時間）、フィルター交換は1匹で2週間ごと（多頭はより頻繁）、246×200×198mm・1.89kg、Wi-Fi 2.4/5GHz | petlibro.com/products/dockstream-2-smart-fountain（グローバル公式。日本語の商品説明はAmazon。日本公式の停電時記載は未確認） |
+| Xiaomi スマートペット給水器 2（MJCWYSJ03） | 公式ストア¥5,780、3L、4000mAh、最大100日（満充電・ネット接続・1日24回給水）、「外出中に停電になっても継続的に給水」、入力5V-2A・定格10W、IPX7（防水プラグ装着時）、フィルター毎月交換推奨 | mi.com/jp/product/xiaomi-smart-pet-fountain2（概要・仕様） |
+| Xiaomi フィルター | ¥1,580（公式ストア表示。入数は未記載） | mi.com/jp/product/xiaomi-smart-pet-fountain2-filter |
+| Litter-Robot 4 バックアップバッテリー | 日本語取扱説明書: 12VDC・1.3A、停電中も稼働、電源遮断で自動切替、Wi-Fi・ナイトライト無効、ライトバー輝度50%低下、購入先は litter-robot.com。米国公式ページ: UB1213k、24〜48時間（1日10回清掃の想定） | litter-robot.com/manual_pdf/Litter-Robot-4-Manual-JP.pdf（p.29）、litter-robot.com/litter-robot-4-backup-battery.html |
+| Litter-Robot 日本FAQ | 「コンセントからの電源供給が必要」。子猫は電源オフの半自動運用を案内。停電・消費電力の記載なし | litter-robot.jp/pages/faq |
+| PETKIT PURA MAX 2 定格入力 | 12V 2A（グローバル公式の取扱説明書 07 BASIC SPECIFICATIONS）。停電時の記載なし | ipet.ch 配布のグローバル版PDF（PuraMax_2.pdf） |
+| CATLINK SCOOPER PRO-X 取扱説明書（2023年4月版） | 電源ボタンなし・アダプター抜き差しでオン/オフ、Wi-Fiなしのオフライン使用可、電源投入時にClean/Pauseが点滅した場合の手順（ドームとコンテナを空にしModeを2回ビープまで長押し）。停電・消費電力・定格の記載なし | oftww.com/wp-content/uploads/2023/04/Manual_ProX_202304.pdf |
+| Neakasa M1 Plus 日本FAQ | 「停電やWi-Fi障害に備え、予備の猫トイレも用意しておくとより安心」。1kg未満は電源コードを抜き通常トイレとして使用。消費電力の記載なし | neakasa.jp/products/neakasa-self-cleaning-cat-litter-box |
+
+※ポータブル電源の試算は、PETKITの12V×2A=24Wを全機種の上限仮定、待機2W/5W・実効80%・1日30分稼働は当サイトの想定（公表値ではない）。
