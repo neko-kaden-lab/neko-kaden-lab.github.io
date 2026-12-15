@@ -3,7 +3,7 @@ title: 猫の冬の留守番｜暖房の使い方・低温やけど・停電の�
 slug: neko-rusuban-fuyu-samusa-taisaku
 description: 冬に猫を留守番させるときの室温の考え方、エアコンとペット用ヒーターの使い分け、低温やけどやコードのかじりなどの安全面、停電・暖房停止のリスク、温湿度計・スマートリモコン・カメラで見守る組み立てを、NITEやメーカー記載を出典に整理します。
 date: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 category: mimamori-rusuban
 type: guide
 tags: [留守番, 冬, 暖房, 低温やけど, 停電, 見守り]
@@ -155,7 +155,7 @@ NITEは、2013年度から2022年度の10年間に通知されたペットによ
 スマートリモコンは、家のWi-Fiとインターネットが動いているときだけ外から操作できます。夏版の記事で確認したSwitchBot ハブ2も、停電中やWi-Fiが切れているときは操作できません。冬は、暖房が止まると室温が下がり始めます。止まったことを知っても、操作できず、現地に行くしかありません。連絡して様子を見に行ってもらえる人を決めておいてください。
 :::
 
-停電への備えは、トイレや給餌器など他の家電にも関わります。トイレの停電対策は[自動トイレの停電対策](/articles/neko-jidou-toilet-teiden/)、給水器は[コードレス自動給水器の停電時の稼働時間](/articles/neko-jidou-kyusuiki-cordless-teiden/)で詳しく扱っています。冬の機器トラブルは[自動給餌器・自動給水器の冬のトラブル](/articles/neko-kyujiki-kyusuiki-fuyu-trouble/)にまとめました。
+停電への備えは、トイレや給餌器など他の家電にも関わります。トイレの停電対策は[自動トイレの停電対策](/articles/neko-jidou-toilet-teiden/)、給水器は[コードレス自動給水器の停電時の稼働時間](/articles/neko-jidou-kyusuiki-cordless-teiden/)で詳しく扱っています。冬の機器トラブルは[自動給餌器・自動給水器の冬のトラブル](/articles/neko-kyujiki-kyusuiki-fuyu-trouble/)にまとめました。機種ごとの停電時の電池や水の残り方は、[自動給餌器の比較](/articles/neko-jidou-kyujiki-hikaku/)と[自動給水器の比較](/articles/neko-jidou-kyusuiki-hikaku/)の早見表で確かめられます。
 
 ## 見守りの組み立て：測る・知らせる・確かめる・人に頼る
 
