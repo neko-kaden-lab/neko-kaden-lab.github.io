@@ -3,7 +3,7 @@ title: 猫の自動トイレおすすめ比較｜対応体重・安全センサ�
 slug: neko-jidou-toilet-osusume-hikaku
 description: 猫の自動トイレ4機種（PETKIT PURA MAX 2・CATLINK SCOOPER PRO-X・Neakasa M1 Plus・Litter-Robot 4）を、対応体重と子猫の扱い、挟まり防止の仕組み、設置サイズ、使える猫砂、ゴミ袋代を含む維持費、保証の条件で比べます。
 date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-16
 priceCheckedOn: "2026年12月1日"
 category: auto-toilet
 type: comparison
@@ -77,6 +77,9 @@ quickPicks:
   - label: 置き場所が低い・狭い
     product: 3
     reason: 高さ55.2cmと低く、狭い場所に置きやすい。正規販売店からの購入かを確認する
+  - label: 安全機能と停電対策の記載重視
+    product: 4
+    reason: 挟み込みを検知したときの動きや、別売バッテリーでの停電時の動作が取扱説明書に書かれている。価格と本体の大きさは4機種で最大
 flow:
   title: あなたの家に合う自動トイレはどれ？
   start: q1

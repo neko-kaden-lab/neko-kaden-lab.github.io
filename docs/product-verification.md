@@ -289,3 +289,8 @@ Amazon.co.jp の商品ページをアプリ内ブラウザ（専用タブ）で�
 | 東京都保健医療局 | 「留守番させる場合も…エアコンなどを利用して温度や湿度を適切に管理」。数字なし | hokeniryo.metro.tokyo.lg.jp/kankyo/aigo/doubutsu_oshirase/nettyuusyou |
 | パナソニック（獣医師監修、2024-05-13更新） | 通年21〜28度前後、夏のエアコン設定26〜28度、湿度40〜60%。出典記載なし・留守番時の記載なし | panasonic.jp/life/air/170104.html |
 
+
+## 2026-12-16 tapo-c210-c220-chigai-neko（新規）
+- 新規ASINなし。C210（B09F9N8GLY）・C220（B0CKWS1VWR）の確認済みASINを再利用。価格・在庫は未確認のため載せていない。
+- 仕様は 2026-12-16 に tp-link.com/jp の各製品ページで確認（C210 は V3）。C220 の猫・犬の鳴き声、ガラス破損音、車両検知は公式で「ベータ機能」→ 既存のカメラ記事2本にも追記。
+- neko-rusuban-fuyu-samusa-taisaku に商品カードを追加（SwitchBot ハブ2 B0BM8VS13P・温湿度計 B07L4QNZVF・Tapo C210。夏版で確認済みのASIN）。
