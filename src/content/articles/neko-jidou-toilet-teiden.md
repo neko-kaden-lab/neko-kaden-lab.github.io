@@ -1,5 +1,5 @@
 ---
-title: 猫の自動トイレは停電でどうなる？機種ごとの公式の記載と、ポータブル電源・UPSで動かせる時間の計算
+title: 猫の自動トイレは停電でどうなる？4機種の公式記載の有無と備え方
 slug: neko-jidou-toilet-teiden
 description: 猫の自動トイレ4機種（Litter-Robot 4・PETKIT PURA MAX 2・CATLINK SCOOPER PRO-X・Neakasa M1 Plus）の停電時の扱いを、取扱説明書と公式FAQの記載から整理。ポータブル電源・UPSで動かせる時間は、機種名とは結びつけず、仮の消費電力を置いた一般的な計算例で示します。
 date: 2026-12-03
