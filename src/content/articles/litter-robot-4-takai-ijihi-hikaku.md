@@ -3,7 +3,7 @@ title: Litter-Robot 4は高い？他の自動トイレとの価格差と3年間�
 slug: litter-robot-4-takai-ijihi-hikaku
 description: Litter-Robot 4は本当に高いのかを、本体価格とゴミ袋・フィルター代を含めた3年間の総額で、Neakasa M1 Plus・CATLINK SCOOPER PRO-X・PETKIT PURA MAX 2と比べます。価格差で何が付いてくるのか、公式の記載から整理します。
 date: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-20
 priceCheckedOn: "2026年12月3日"
 category: auto-toilet
 type: comparison
@@ -192,7 +192,7 @@ Litter-Robot 4の3年間の総額は、ほかの3機種の試算の範囲と比�
 
 | 項目 | Litter-Robot 4（公式の記載） | 比べるときの見方 |
 |---|---|---|
-| 推奨頭数 | 最大4匹 | ほかの3機種は、CATLINKが最大3匹まで、PETKITとNeakasaは公式ページに上限の記載を確認できなかった |
+| 推奨頭数 | 最大4匹 | ほかの3機種は、CATLINKが最大3匹まで、Neakasaが2〜3匹程度（日本公式FAQのおすすめ。2026年12月20日確認）、PETKITは公式ページに記載を確認できなかった |
 | 安全機能 | カーテンセンサー・重量センサー・挟み込み防止センサー。挟み込みを検知すると停止して5秒逆回転。猫が離れてから15秒待って再開 | どの機種も事故を確実に防ぐ保証はない。記載の詳しさと、実際の安全は別の問題 |
 | 清掃までの待ち時間 | 3・7・15・25・30分から選べる（初期設定7分） | ほかの機種にも待ち時間の設定はある。CATLINKの初期値は5分 |
 | 停電時 | 別売のバックアップバッテリー（12VDC・1.3A）で停電中も動作。Wi-Fiとナイトライトは止まる。購入先は litter-robot.com と記載 | Neakasaは予備のトイレを推奨。CATLINK・PETKITは取扱説明書や日本公式ページに記載なし |

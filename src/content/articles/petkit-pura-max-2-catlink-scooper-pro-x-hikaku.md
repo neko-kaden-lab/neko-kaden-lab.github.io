@@ -3,7 +3,7 @@ title: PETKIT PURA MAX 2とCATLINK SCOOPER PRO-Xを比較｜サイズ・体重�
 slug: petkit-pura-max-2-catlink-scooper-pro-x-hikaku
 description: 自動トイレのPETKIT PURA MAX 2とCATLINK SCOOPER PRO-Xを、公式の対応体重、設置サイズ、入口、使える猫砂、ゴミ袋・フィルターの費用、保証の条件、購入先の注意で2機種に絞って比べます。3年間の総額の試算つきです。
 date: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-20
 priceCheckedOn: "2026年12月3日"
 category: auto-toilet
 type: comparison
@@ -93,7 +93,7 @@ PETKIT PURA MAX 2とCATLINK SCOOPER PRO-Xは、どちらも猫が中に入るド
 | 確認すること | PETKIT PURA MAX 2 | CATLINK SCOOPER PRO-X |
 |---|---|---|
 | 置き場所の高さ | 55.2cm | 71cm |
-| 対応体重の根拠 | 日本公式に記載なし（グローバル公式の後継機のページは1.5〜10kg） | 日本公式の商品ページに1.5〜10kgと明記 |
+| 対応体重の根拠 | 日本公式に記載なし（グローバル公式の後継機のページは1.5〜10kg。8〜10kgの猫は販売元で確認） | 日本公式の商品ページに1.5〜10kgと明記 |
 | 頭数の目安 | 日本公式ページに記載なし | 商品ページは最大3匹まで、FAQは2〜3匹が目安 |
 | 保証 | 2年（正規販売店での購入品に限る） | 公式ストアは1年。取扱説明書は注文日から12か月で、OFTが輸入販売した製品に限る |
 
@@ -258,7 +258,7 @@ PETKITの保証は2年と長めですが、正規販売店での購入品に限�
 
 ### Q. PETKIT PURA MAX 2とCATLINK SCOOPER PRO-Xで、対応体重は違いますか？
 
-数字は同じで、どちらも1.5〜10kgです。ただしCATLINKは日本語の公式ページに明記されているのに対し、PETKITは日本公式ページに記載がなく、グローバル公式（後継機 PUROBOT MAX 3 のページ）の値です。仔猫（〜6か月）はCATLINKが使用不可、PETKITが生後6か月以上としています。
+数字は同じで、どちらも1.5〜10kgです。ただしCATLINKは日本語の公式ページに明記されているのに対し、PETKITは日本公式ページに記載がなく、グローバル公式（後継機 PUROBOT MAX 3 のページ）の値です。この値は後継機のもので、PURA MAX 2自体の上限は確認できていません。8〜10kgの猫は、買う前に販売元で確かめてください。仔猫（〜6か月）はCATLINKが使用不可、PETKITが生後6か月以上としています。
 
 ### Q. 2匹以上の多頭飼いで使えますか？
 
