@@ -3,7 +3,7 @@ title: PETKIT PURA MAX 2とCATLINK SCOOPER PRO-Xを比較｜サイズ・体重�
 slug: petkit-pura-max-2-catlink-scooper-pro-x-hikaku
 description: 自動トイレのPETKIT PURA MAX 2とCATLINK SCOOPER PRO-Xを、公式の対応体重、設置サイズ、入口、使える猫砂、ゴミ袋・フィルターの費用、保証の条件、購入先の注意で2機種に絞って比べます。3年間の総額の試算つきです。
 date: 2026-12-03
-updated: 2026-12-20
+updated: 2026-12-22
 priceCheckedOn: "2026年12月3日"
 category: auto-toilet
 type: comparison
@@ -110,7 +110,7 @@ PETKIT PURA MAX 2とCATLINK SCOOPER PRO-Xは、どちらも猫が中に入るド
 | 項目 | PETKIT PURA MAX 2 | CATLINK SCOOPER PRO-X |
 |---|---|---|
 | 自動運転の体重の下限 | 1.5kg（グローバル公式・後継機のページ） | 1.5kg（1.5kg未満は使用不可） |
-| 体重の上限 | 10kg（同上） | 10kg（メーカー推奨体重。FAQは「重さの上限はない」としつつ、猫の体重が本体の重量を超えると転倒の危険があると注意） |
+| 体重の上限 | 後継機は10kg（同上）。本機の上限は確認できず | 10kg（メーカー推奨体重。FAQは「重さの上限はない」としつつ、猫の体重が本体の重量を超えると転倒の危険があると注意） |
 | 月齢の制限 | 生後6か月以上（同上） | 仔猫（〜6か月）は使用不可 |
 | 猫を検知する仕組み | 重量センサー、赤外線センサー | 重量センサー（ドームに入ると停止）、排泄ポートの挟み込み防止センサー |
 | 動作中に猫が入ったとき | トイレボックスに入ると停止、近くにいると停止（日本公式） | 一時停止し、出てから約15秒で再開（取扱説明書） |
