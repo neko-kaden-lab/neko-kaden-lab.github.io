@@ -3,7 +3,7 @@ title: 猫の夏の留守番｜エアコンの温度管理と見守りの組み�
 slug: neko-rusuban-natsu-eakon-ondo-mimamori
 description: 夏に猫を留守番させるときの室温管理を、環境省・東京都・メーカー公式の記載を出典に整理します。室温の目安の読み方、停電やエアコンの停止など室温が外れる原因、温湿度計・スマートリモコン・カメラを使った見守りの組み立てと費用の目安をまとめます。
 date: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-23
 priceCheckedOn: "2026年12月1日"
 category: mimamori-rusuban
 type: guide
@@ -205,7 +205,7 @@ Bluetoothの温湿度計で、単体では手元のスマートフォンの範�
 
 ### Tapo C210：映像で確かめるための道具
 
-猫の様子を映像で見られるカメラです。室温は分からないため、温湿度計やハブ2のセンサーと組み合わせて使います。カメラの選び方は、[月額料金なしで使えるペットカメラ比較](/articles/pet-camera-getsugaku-nashi/)で詳しく比べています。
+猫の様子を映像で見られるカメラです。室温は分からないため、温湿度計やハブ2のセンサーと組み合わせて使います。カメラの選び方は、[月額料金なしで使えるペットカメラ比較](/articles/pet-camera-getsugaku-nashi/)で詳しく比べています。録画用のmicroSDカードは別売で、TP-LinkはSAMSUNG Evo PlusとTOPESELのカードをおすすめしないとしています。
 
 ## つまずきポイント
 

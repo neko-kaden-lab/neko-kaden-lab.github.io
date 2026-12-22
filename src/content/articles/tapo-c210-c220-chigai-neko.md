@@ -3,7 +3,7 @@ title: Tapo C210とC220の違い｜猫の見守りカメラにはどっち？画
 slug: tapo-c210-c220-chigai-neko
 description: TP-Linkの見守りカメラTapo C210とC220の違いを、猫の留守番で使う視点から整理。画素数、フレームレート、視野角、ペット検知と猫の鳴き声検知の扱い、録画の方法を公式仕様で比べ、どちらを選ぶか、どこに置くかまでまとめます。
 date: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-23
 category: mimamori-rusuban
 type: comparison
 tags: [Tapo C210, Tapo C220, 見守りカメラ, ペットカメラ, 留守番]
@@ -178,7 +178,7 @@ C210でも、猫が動けば「何かが動いた」という動体検知の対�
 
 ### 録画にはmicroSDカードが別に必要
 
-どちらの機種も、カードは別売りです。microSDカードに録画すれば、月額料金なしで後から見返せます。対応するのは4GB〜512GBのmicroSDHC・microSDXCカードです。
+どちらの機種も、カードは別売りです。microSDカードに録画すれば、月額料金なしで後から見返せます。対応するのは4GB〜512GBのmicroSDHC・microSDXCカードです。ただし、TP-LinkはSAMSUNG Evo PlusとTOPESELのmicroSDカードの使用をおすすめしていません（カードが破損する可能性があるため）。
 
 クラウドへの保存や、画像付きの通知は、有料サービスのTapo Careの機能です。月額なしでどこまでできるかは[月額料金なしで使えるペットカメラ比較](/articles/pet-camera-getsugaku-nashi/)で詳しく整理しています。
 
@@ -195,7 +195,7 @@ C210でも、猫が動けば「何かが動いた」という動体検知の対�
 :::check 買う前のチェック
 - 自宅のWi-Fiルーターで2.4GHz帯が使える（2機種とも5GHzには対応していない）
 - 置きたい場所の近くにコンセントがある（電池では動かない）
-- microSDカードを一緒に用意する
+- microSDカードを一緒に用意する（TP-LinkはSAMSUNG Evo PlusとTOPESELのカードをおすすめしていない）
 - 停電中やWi-Fiが切れている間は、外から見られないことを分かっている
 :::
 

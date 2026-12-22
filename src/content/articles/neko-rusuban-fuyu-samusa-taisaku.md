@@ -3,7 +3,7 @@ title: 猫の冬の留守番｜暖房の使い方・低温やけど・停電の�
 slug: neko-rusuban-fuyu-samusa-taisaku
 description: 冬に猫を留守番させるときの室温の考え方、エアコンとペット用ヒーターの使い分け、低温やけどやコードのかじりなどの安全面、停電・暖房停止のリスク、温湿度計・スマートリモコン・カメラで見守る組み立てを、NITEやメーカー記載を出典に整理します。
 date: 2026-12-14
-updated: 2026-12-16
+updated: 2026-12-23
 category: mimamori-rusuban
 type: guide
 tags: [留守番, 冬, 暖房, 低温やけど, 停電, 見守り]
@@ -195,7 +195,7 @@ NITEは、2013年度から2022年度の10年間に通知されたペットによ
 
 <!-- PRODUCTS -->
 
-カメラをTapoから選ぶなら、[Tapo C210とC220の違い](/articles/tapo-c210-c220-chigai-neko/)も参考にしてください。
+カメラをTapoから選ぶなら、[Tapo C210とC220の違い](/articles/tapo-c210-c220-chigai-neko/)も参考にしてください。録画用のmicroSDカードは別売で、TP-LinkはSAMSUNG Evo PlusとTOPESELのカードをおすすめしないとしています。
 
 ### 不在の長さ別の組み立て例
 

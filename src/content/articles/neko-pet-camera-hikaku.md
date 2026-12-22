@@ -3,7 +3,7 @@ title: 猫の見守りカメラ（ペットカメラ）比較｜Furbo・Tapo・S
 slug: neko-pet-camera-hikaku
 description: 留守番中の猫を見守るカメラ5機種（Furboネコカメラ、Tapo C200・C210・C220、SwitchBot 見守りカメラ Plus 3MP）を、解像度・首振り・夜間撮影・録画方法・Wi-Fi・月額料金を含めた2年間の総額で比べます。
 date: 2026-12-01
-updated: 2026-12-16
+updated: 2026-12-23
 priceCheckedOn: "2026年12月1日"
 category: mimamori-rusuban
 type: comparison
@@ -99,8 +99,8 @@ flow:
     q1: { q: "外出先からおやつをあげたり、猫向けの通知を使ったりしたい？（月額料金を払える）", yes: r_furbo, no: q2 }
     q2: { q: "いちばん重視することは？", options: [{ label: "特にない・迷っている", next: r_c210 }, { label: "画質・ペット検知", next: r_c220 }, { label: "使わない時間はレンズを隠したい", next: r_sb }, { label: "とにかく安く", next: r_c200 }] }
     r_furbo: { result: "Furboネコカメラ", product: 5, text: "定額パッケージは月額料金が前提で、2年間の総額は1年契約×2で約19,400円（記事の計算）。電源アダプターは同梱されません。" }
-    r_c210: { result: "Tapo C210", product: 1, text: "3,000円台で水平360°・垂直114°の首振り、2304×1296の解像度。録画はmicroSDカード（別売）で、月額料金なしで使えます。" }
-    r_c220: { result: "Tapo C220", product: 2, text: "2560×1440（4MP）で、今回の5機種で最も高い解像度。AI検知の項目にペット検知と猫の鳴き声検知（ベータ機能）が含まれます。" }
+    r_c210: { result: "Tapo C210", product: 1, text: "3,000円台で水平360°・垂直114°の首振り、2304×1296の解像度。録画はmicroSDカード（別売）で、月額料金なしで使えます。microSDカードは、SAMSUNG Evo PlusとTOPESELがおすすめされていません。" }
+    r_c220: { result: "Tapo C220", product: 2, text: "2560×1440（4MP）で、今回の5機種で最も高い解像度。AI検知の項目にペット検知と猫の鳴き声検知（ベータ機能）が含まれます。microSDカードは、SAMSUNG Evo PlusとTOPESELがおすすめされていません。" }
     r_sb: { result: "SwitchBot 見守りカメラ Plus 3MP", product: 3, text: "プライバシーモードではレンズが本体の内側に回転して物理的に隠れます。microSDの対応は最大256GBです。" }
     r_c200: { result: "Tapo C200", product: 4, text: "確認時点の価格では5機種で最も安く、首振りと夜間撮影に対応。解像度は1080pです。" }
   note: "※記事末の「まとめ」と同じ基準です。5機種ともWi-Fiは2.4GHzのみの対応です。"
@@ -232,7 +232,7 @@ Furboシッターを契約すると、自動録画やAIの通知などが使え�
 ## 設置のつまずきポイント
 
 - **Wi-Fiにつながらない**：5機種とも2.4GHz帯のみに対応しています。ルーターが5GHzだけを出す設定になっていないか確認します。
-- **microSDカードを入れ忘れる**：Tapo・SwitchBotは、カードがないと本体に録画できません（カードは別売）。SwitchBotは推奨ブランドを公式に案内しています。
+- **microSDカードを入れ忘れる**：Tapo・SwitchBotは、カードがないと本体に録画できません（カードは別売）。TP-Linkは、Tapo C210・C220でSAMSUNG Evo PlusとTOPESELのmicroSDカードをおすすめしないとしています（カードが破損する可能性があるため）。SwitchBotは推奨ブランドを公式に案内しています。
 - **見知らぬ人に見られる不安**：アプリのアカウントには推測されにくいパスワードを設定し、2段階認証が使えるなら有効にします。共有する家族の範囲も決めておきます。
 
 :::warning コード噛み・落下・夏の室温

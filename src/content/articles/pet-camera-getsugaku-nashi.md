@@ -3,7 +3,7 @@ title: 月額料金なしで使えるペットカメラ比較｜Tapo・SwitchBot
 slug: pet-camera-getsugaku-nashi
 description: 月額料金を払わずに猫を見守れるカメラを、無料でできること・有料プランで増えること・microSDカードに何日分録れるかで比べます。Tapo C200・C210・C220、SwitchBot、ATOM Cam Swingと、月額ありのFurboとの3年間の総額も計算します。
 date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-23
 priceCheckedOn: "2026年12月1日"
 category: mimamori-rusuban
 type: comparison
@@ -111,9 +111,9 @@ flow:
     q3: { q: "いちばん重視することは？", options: [{ label: "特にない・迷っている", next: r_c210 }, { label: "総額をできるだけ小さく", next: r_c200 }, { label: "画質", next: r_c220 }, { label: "使わない時間はレンズを隠したい", next: r_sb }] }
     r_furbo: { result: "Furboネコカメラ", product: 6, text: "定額パッケージは月額料金が前提です。「月額なし」を条件にするなら単体（公式¥18,480）での購入になります。" }
     r_atom: { result: "ATOM Cam Swing", product: 5, text: "クラウド録画Liteは年額¥3,000（1台）。microSDは最大32GBまでなので、月額なしで長期間の映像を残す用途には向きません。" }
-    r_c210: { result: "Tapo C210", product: 1, text: "3,000円台で首振り・3MP・最大512GBのmicroSD録画。写真付き通知などは、あとから有料のTapo Careで足せます。" }
+    r_c210: { result: "Tapo C210", product: 1, text: "3,000円台で首振り・3MP・最大512GBのmicroSD録画。写真付き通知などは、あとから有料のTapo Careで足せます。microSDカードは、SAMSUNG Evo PlusとTOPESELがおすすめされていません。" }
     r_c200: { result: "Tapo C200", product: 2, text: "確認時点の価格では今回の候補で最も安く、3年間の総額も約3,000円。解像度は1080p、水平の視野は75.2°と狭めです。" }
-    r_c220: { result: "Tapo C220", product: 3, text: "4MPの解像度で、C210との差は1,000円ほど。どの検知機能が無料で使えるかは、アプリやTapo公式で確かめてください。" }
+    r_c220: { result: "Tapo C220", product: 3, text: "4MPの解像度で、C210との差は1,000円ほど。どの検知機能が無料で使えるかは、アプリやTapo公式で確かめてください。microSDカードは、SAMSUNG Evo PlusとTOPESELがおすすめされていません。" }
     r_sb: { result: "SwitchBot 見守りカメラ Plus 3MP", product: 4, text: "プライバシーモードでレンズが物理的に隠れます。microSDは最大256GB、保証は3年（条件は公式の保証規定で確認）。" }
   note: "※記事末の「まとめ」と同じ基準です。月額なしで使う場合、録画を見返せる期間はmicroSDカードの容量で決まります。"
 ---
@@ -311,7 +311,7 @@ Tapoは最大512GBまで対応します。長い期間の映像を残したい�
 
 ### Q. microSDカードは何GBを買えばいいですか？
 
-残したい日数とカメラの対応容量で決めます。ATOM Cam Swingの公表値（HD画質で1分4〜8MB）で計算すると、32GBで連続録画は約3〜6日分です。SwitchBot 見守りカメラ Plus 3MPは最大256GB、Tapoは最大512GBまで対応します。カメラが対応する上限を超えるカードは使えないので注意してください。
+残したい日数とカメラの対応容量で決めます。ATOM Cam Swingの公表値（HD画質で1分4〜8MB）で計算すると、32GBで連続録画は約3〜6日分です。SwitchBot 見守りカメラ Plus 3MPは最大256GB、Tapoは最大512GBまで対応します。カメラが対応する上限を超えるカードは使えないので注意してください。また、TP-LinkはTapo C210・C220で、SAMSUNG Evo PlusとTOPESELのmicroSDカードをおすすめしていません（カードが破損する可能性があるため）。
 
 ### Q. Furboは解約しても使えますか？
 
