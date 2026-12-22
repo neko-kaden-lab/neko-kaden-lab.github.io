@@ -3,7 +3,7 @@ title: 自動トイレに使える猫砂の選び方｜鉱物・おから・紙�
 slug: neko-jidou-toilet-nekozuna
 description: 猫の自動トイレで使える猫砂を、Litter-Robot 4・Neakasa M1 Plus・CATLINK SCOOPER PRO-X・PETKIT PURA MAX 2の公式の対応表で比較。鉱物系・おから系・紙・シリカゲルの向き不向き、粒の大きさの条件、砂の切り替え方、1kgあたりの価格もまとめます。
 date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-23
 priceCheckedOn: "2026年12月1日"
 category: auto-toilet
 type: comparison
@@ -134,6 +134,8 @@ flow:
 :::point 4機種に共通する条件
 4機種に共通しているのは「しっかり固まる砂」が前提という点です。鉱物系（ベントナイト）は、Neakasa・Litter-Robot 4 が推奨・対応と明記し、CATLINK の条件（しっかり固まり粒が細かい）にも合いやすい素材で、迷ったときの第一候補になります（PETKITのベントナイト対応はグローバル公式の後継機のページの表記）。
 :::
+
+> ※2026年11月13日に、PETKIT PURA MAX 2（P9902）の後継モデル「P9906」が発売されました。販売元の発表では、入口が20×25.5cmから26.7×27.3cmに広がり、価格はフルセット62,500円・ベーシックセット59,800円です（[販売元ウエニ貿易の発表](https://prtimes.jp/main/html/rd/p/000002077.000025284.html)、2026年12月23日確認）。この記事の比較はP9902の内容です。本文の「後継機のページ」はグローバル公式のPUROBOT MAX 3のページのことで、このP9906の発表とは別の資料です。
 
 <!-- FIGURE -->
 
