@@ -3,7 +3,7 @@ title: PETKIT PURA MAX 2とCATLINK SCOOPER PRO-Xを比較｜サイズ・体重�
 slug: petkit-pura-max-2-catlink-scooper-pro-x-hikaku
 description: 自動トイレのPETKIT PURA MAX 2とCATLINK SCOOPER PRO-Xを、公式の対応体重、設置サイズ、入口、使える猫砂、ゴミ袋・フィルターの費用、保証の条件、購入先の注意で2機種に絞って比べます。3年間の総額の試算つきです。
 date: 2026-12-03
-updated: 2026-12-22
+updated: 2026-12-23
 priceCheckedOn: "2026年12月3日"
 category: auto-toilet
 type: comparison
@@ -52,18 +52,18 @@ chart:
 quickPicks:
   - label: 置き場所の高さが限られている
     product: 1
-    reason: 高さ55.2cmで、CATLINK SCOOPER PRO-X（71cm）より約16cm低い
+    reason: 高さ55.2cmで、CATLINK SCOOPER PRO-X（71cm）より約16cm低い。後継機のページの対応は1.5〜10kg・生後6か月以上
   - label: 日本語の資料と国内正規取扱店の表記を重視したい
     product: 2
-    reason: 日本語の取扱説明書があり、AmazonではAmazon.co.jpが販売する国内正規取扱店表記の商品がある
+    reason: 日本語の取扱説明書があり、AmazonではAmazon.co.jpが販売する国内正規取扱店表記の商品がある。対応体重は1.5〜10kg、生後6か月までの子猫は使えない
   - label: 保証の年数を重視したい
     product: 1
-    reason: 日本公式は保証2年（正規販売店での購入品に限る）。CATLINKは公式ストアで1年
+    reason: 日本公式は保証2年（正規販売店での購入品に限る）。CATLINKは公式ストアで1年。後継機のページの対応は1.5〜10kg・生後6か月以上
 flow:
   title: 2機種のどちらが合う？
   start: q1
   nodes:
-    q1: { q: "置き場所の高さが60cm未満に限られている？", yes: r_petkit, no: q2 }
+    q1: { q: "置き場所の高さが71cm以下に限られている？", yes: r_petkit, no: q2 }
     q2: { q: "Amazonで買い、日本語の取扱説明書で動作を確認したい？", yes: r_catlink, no: q3 }
     q3: { q: "日本公式ストアで買い、保証2年を重視する？", yes: r_petkit, no: r_catlink }
     r_petkit: { result: "PETKIT PURA MAX 2", product: 1, text: "高さ55.2cmで置き場所を選びにくい機種です。対応体重は日本公式ページに記載がないため、グローバル公式の値（1.5〜10kg・生後6か月以上）をメーカーに確認してください。保証は正規販売店での購入品に限られます。" }

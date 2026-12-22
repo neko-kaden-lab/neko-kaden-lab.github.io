@@ -3,7 +3,7 @@ title: 子猫の自動トイレは何キロ・何ヶ月から？公式の下限�
 slug: neko-jidou-toilet-koneko
 description: 子猫が自動トイレを使える体重と月齢を、Neakasa M1 Plus・Litter-Robot 4・CATLINK SCOOPER PRO-X・PETKIT PURA MAX 2の公式の記載で比較。下限に届くまでの電源オフの使い方、買う時期、獣医師への相談の目安も整理します。
 date: 2026-12-03
-updated: 2026-12-20
+updated: 2026-12-23
 priceCheckedOn: "2026年12月3日"
 category: auto-toilet
 type: comparison
@@ -81,7 +81,7 @@ flow:
   title: 子猫がいる家の自動トイレの考え方
   start: q1
   nodes:
-    q1: { q: "子猫の体重は、検討中の機種の下限（1〜1.5kg）を超えていますか？", yes: q2, no: r_wait }
+    q1: { q: "子猫の体重は1.5kg以上ですか？（4機種でいちばん高い下限）", yes: q2, no: r_wait }
     q2: { q: "月齢の制限がある機種（CATLINK・PETKITは生後6か月）も満たしていますか？", yes: q3, no: r_month }
     q3: { q: "下限に届くまで、電源を切って通常のトイレとして使う案内が公式にある機種がよい？", yes: q4, no: r_catlink }
     q4: { q: "乗り降りを助ける補助ステップも使いたい（予算に余裕がある）？", yes: r_lr4, no: r_neakasa }

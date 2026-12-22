@@ -3,7 +3,7 @@ title: Litter-Robot 4は高い？他の自動トイレとの価格差と3年間�
 slug: litter-robot-4-takai-ijihi-hikaku
 description: Litter-Robot 4は本当に高いのかを、本体価格とゴミ袋・フィルター代を含めた3年間の総額で、Neakasa M1 Plus・CATLINK SCOOPER PRO-X・PETKIT PURA MAX 2と比べます。価格差で何が付いてくるのか、公式の記載から整理します。
 date: 2026-12-03
-updated: 2026-12-20
+updated: 2026-12-23
 priceCheckedOn: "2026年12月3日"
 category: auto-toilet
 type: comparison
@@ -74,24 +74,24 @@ chart:
 quickPicks:
   - label: 停電対策や安全機能の記載を日本語で確かめたい
     product: 1
-    reason: 取扱説明書に挟み込み防止センサーの動きと、別売バッテリーでの停電時の動作が書かれている
+    reason: 取扱説明書に挟み込み防止センサーの動きと、別売バッテリーでの停電時の動作が書かれている。対応体重は1.36kg以上
   - label: 本体を5万円前後に収めたい
     product: 2
-    reason: 自動清掃は体重1kg以上が目安で、3年間の総額の試算は約4.9万〜5.6万円（猫1匹・猫砂を除く。本体は確認時点のセール価格）
+    reason: 自動清掃は体重1kg以上が目安で、3年間の総額の試算は約4.9万〜5.6万円（猫1匹・猫砂を除く。本体は確認時点のセール価格）。10kgに近い猫はメーカーへ確認
   - label: 置き場所の高さが限られている
     product: 4
-    reason: 高さ55.2cmと、Litter-Robot 4（75cm）より約20cm低い。購入先が正規販売店かは確認する
+    reason: 高さ55.2cmと、Litter-Robot 4（75cm）より約20cm低い。購入先が正規販売店かは確認する。後継機のページの対応は1.5〜10kg・生後6か月以上
 flow:
   title: Litter-Robot 4を選ぶ理由はある？
   start: q1
   nodes:
     q1: { q: "停電時の動作や挟み込み防止センサーの動きを、日本語の取扱説明書で確かめてから選びたい？", yes: q2, no: q3 }
     q2: { q: "別売のバックアップバッテリーの購入（購入先は litter-robot.com と記載）や、高さ75cmの置き場所を用意できる？", yes: r_lr4, no: r_catlink }
-    q3: { q: "置き場所の高さが60cm未満に限られている？", yes: r_petkit, no: r_neakasa }
-    r_lr4: { result: "Litter-Robot 4", product: 1, text: "日本公式ストアでは30日間の全額返金保証があります（Amazonの出品に同じ条件が付くかは販売元に確認）。3年間の総額はほかの機種の約2.4〜3.7倍になる試算です。" }
-    r_catlink: { result: "CATLINK SCOOPER PRO-X", product: 3, text: "日本語の取扱説明書で体重・頭数・センサーの動きを確認できます。停電時の動作は取扱説明書に記載がないため、普通のトイレを残してください。" }
-    r_petkit: { result: "PETKIT PURA MAX 2", product: 4, text: "高さ55.2cmで置き場所を選びにくい機種です。保証は正規販売店での購入品に限られるため、購入先を確認してください。" }
-    r_neakasa: { result: "Neakasa M1 Plus", product: 2, text: "自動清掃は体重1kg以上が目安のオープン型。3年間の総額の試算は約4.9万〜5.6万円です。停電時の記載はなく、予備のトイレを用意するよう公式FAQが案内しています。" }
+    q3: { q: "置き場所の高さが64cm以下に限られている？", yes: r_petkit, no: r_neakasa }
+    r_lr4: { result: "Litter-Robot 4", product: 1, text: "日本公式ストアでは30日間の全額返金保証があります（Amazonの出品に同じ条件が付くかは販売元に確認）。3年間の総額はほかの機種の約2.4〜3.7倍になる試算です。対応体重は1.36kg以上です。" }
+    r_catlink: { result: "CATLINK SCOOPER PRO-X", product: 3, text: "日本語の取扱説明書で体重・頭数・センサーの動きを確認できます。停電時の動作は取扱説明書に記載がないため、普通のトイレを残してください。本体の高さは71cmです。対応体重は1.5〜10kgで、生後6か月までの子猫は使えません。" }
+    r_petkit: { result: "PETKIT PURA MAX 2", product: 4, text: "高さ55.2cmで置き場所を選びにくい機種です。保証は正規販売店での購入品に限られるため、購入先を確認してください。対応体重と月齢は日本公式で確認できず、グローバル公式の後継機のページでは1.5〜10kg・生後6か月以上です。" }
+    r_neakasa: { result: "Neakasa M1 Plus", product: 2, text: "自動清掃は体重1kg以上が目安のオープン型。3年間の総額の試算は約4.9万〜5.6万円です。停電時の記載はなく、予備のトイレを用意するよう公式FAQが案内しています。10kgに近い猫や超える猫は、買う前にメーカーへ確認してください。" }
   note: "※記事末の「まとめ」と同じ基準で分けています。価格の安さで順位をつけたものではありません。"
 ---
 

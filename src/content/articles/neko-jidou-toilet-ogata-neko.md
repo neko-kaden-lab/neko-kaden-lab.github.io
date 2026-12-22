@@ -3,7 +3,7 @@ title: 大型猫（メインクーンなど）の自動トイレ｜対応体重�
 slug: neko-jidou-toilet-ogata-neko
 description: 体の大きな猫が自動トイレを使えるかを、Neakasa M1 Plus・Litter-Robot 4・CATLINK SCOOPER PRO-X・PETKIT PURA MAX 2の公式の対応体重、入口サイズ、内寸、本体重量で比べます。家で猫の体長を測って確かめる手順つきです。
 date: 2026-12-03
-updated: 2026-12-22
+updated: 2026-12-23
 priceCheckedOn: "2026年12月3日"
 category: auto-toilet
 type: comparison
@@ -80,7 +80,7 @@ quickPicks:
     reason: 開口部φ40cmと公表され、日本公式ページに体重の上限の記載がない。価格は通常¥148,000前後。確認時点はセール中で¥133,000前後
   - label: 内寸の数字を見て、紙の型で試してから買いたい
     product: 3
-    reason: ドーム内寸（幅45×奥40×高33cm）と入口（26×26cm）が公式ページに載っている
+    reason: ドーム内寸（幅45×奥40×高33cm）と入口（26×26cm）が公式ページに載っている。対応体重は10kgまで
 flow:
   title: 大きな猫に合う自動トイレはどれ？
   start: q1
@@ -88,9 +88,9 @@ flow:
     q1: { q: "屋根のない形で、猫が中で向きを変えやすいほうがよい？", yes: r_neakasa, no: q2 }
     q2: { q: "予算に余裕があり、入口の広さ（開口部φ40cm）を重視したい？", yes: r_lr4, no: q3 }
     q3: { q: "ドーム型でよく、公式の内寸を見て紙の型で試せる？", yes: r_catlink, no: r_neakasa }
-    r_neakasa: { result: "Neakasa M1 Plus", product: 1, text: "日本公式は体重10kgまでの猫でも出入りしやすいと説明しています。大型猫は体重だけでなく、中で無理なく方向転換できるかも確認するよう公式FAQが案内しています。" }
+    r_neakasa: { result: "Neakasa M1 Plus", product: 1, text: "日本公式は体重10kgまでの猫でも出入りしやすいと説明しています。大型猫は体重だけでなく、中で無理なく方向転換できるかも確認するよう公式FAQが案内しています。10kgに近い猫や超える猫は、買う前にメーカーへ確認してください。" }
     r_lr4: { result: "Litter-Robot 4", product: 2, text: "開口部φ40cmで、日本公式ページの対応体重は1.36kg以上（上限の記載なし）です。高さ75cm・奥行き68.6cmと大きく、通常¥148,000前後（確認時点はセール中で¥133,000前後）です。" }
-    r_catlink: { result: "CATLINK SCOOPER PRO-X", product: 3, text: "ドーム内 幅45×奥40×高33cm、入口 26×26cmと数字が出ています。大きな猫は窮屈になる可能性があるため、体長と照らし合わせるよう公式FAQが注意しています。" }
+    r_catlink: { result: "CATLINK SCOOPER PRO-X", product: 3, text: "ドーム内 幅45×奥40×高33cm、入口 26×26cmと数字が出ています。大きな猫は窮屈になる可能性があるため、体長と照らし合わせるよう公式FAQが注意しています。対応体重は1.5〜10kgです。10kgを超える猫は、販売元に使用可否を確認するまで使わないでください。" }
   note: "※記事末の「まとめ」と同じ基準で分けています。PETKITは日本公式に対応体重・入口サイズの記載がないため、分岐に入れていません。"
 ---
 
