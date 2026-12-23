@@ -105,6 +105,8 @@ flow:
 3. **使える猫砂**と**維持費**（ゴミ袋代・電気代）
 4. **停電やWi-Fiが切れたときの動作**と**保証の条件**
 
+先に条件が決まる人：10kg前後より大きい猫は[大型猫の自動トイレ](/articles/neko-jidou-toilet-ogata-neko/)、子猫は[子猫は何キロ・何か月から](/articles/neko-jidou-toilet-koneko/)、2匹以上は[多頭飼いの台数の決め方](/articles/neko-jidou-toilet-tatougai/)を先に確かめてください。
+
 <!-- FLOW -->
 
 :::note
@@ -317,12 +319,14 @@ Litter-Robot 4は推奨最大4匹と公表しています。ただし頭数が�
 
 - **体重の軽い猫から使いたい・屋根のない形がよい**：[Neakasa M1 Plus](amazon:B0GK8S1G6N)（自動清掃は1kg以上が目安、オープン型）
 - **日本語の資料と正規ルートを重視**：[CATLINK SCOOPER PRO-X](amazon:B0BY7V3P4G)（国内代理店の取扱説明書、Amazonは国内正規取扱店表記の商品）
-- **置き場所が低い・狭い**：PETKIT PURA MAX 2（高さ55.2cm）。ただし正規販売店からの購入を確認
+- **置き場所が低い・狭い**：[PETKIT PURA MAX 2](#p-3)（高さ55.2cm）。ただし正規販売店からの購入を確認
 - **予算に余裕があり、安全機能と停電対策の記載を重視**：[Litter-Robot 4](amazon:B0H2FT6X2M)
 
 関連記事：
 
 - 留守中の食事を自動にするなら [猫の自動給餌器おすすめ比較](/articles/neko-jidou-kyujiki-hikaku/)
 - トイレや食事の様子を外から確認したいなら [猫の見守りカメラ（ペットカメラ）比較](/articles/neko-pet-camera-hikaku/)
+- ゴミ袋や猫砂の年間の費用を詳しく見るなら [自動トイレのランニングコスト比較](/articles/neko-jidou-toilet-running-cost/)
+- 停電が心配なら [自動トイレは停電でどうなる？](/articles/neko-jidou-toilet-teiden/)
 
 ※本記事の仕様は各メーカーの日本公式サイト・取扱説明書の公開値（PETKITの一部の値は、グローバル公式のPURA MAX 2の取扱説明書と、後継機 PUROBOT MAX 3 のページの表記）で、2026年12月1日時点のものです（Neakasa の体重の上限だけは2026年12月20日に再確認し、M1 Lite のページの記載もこの日に確認しました）。価格は同日のAmazon.co.jpの価格（PETKITは日本公式ストアの価格。ブラックフライデー期間中を含む）を丸めた目安です。ゴミ袋代・電気代は記事中の前提にもとづく試算で、実際の費用は使い方や頭数により変わります。
