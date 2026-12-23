@@ -270,10 +270,10 @@ Tapo・SwitchBotは、microSDカードを入れれば月額料金なしで録画
 
 ## まとめ：どれを選ぶか
 
-- **迷ったら**：Tapo C210（3,000円台で首振り・3MP・microSD録画）
-- **画質とペット検知を重視**：Tapo C220（4MP、ペット検知。猫の鳴き声検知はベータ機能）
-- **使わない時間はレンズを隠したい**：SwitchBot 見守りカメラ Plus 3MP
-- **とにかく安く**：Tapo C200
+- **迷ったら**：[Tapo C210](amazon:B09F9N8GLY)（3,000円台で首振り・3MP・microSD録画）
+- **画質とペット検知を重視**：[Tapo C220](amazon:B0CKWS1VWR)（4MP、ペット検知。猫の鳴き声検知はベータ機能）
+- **使わない時間はレンズを隠したい**：[SwitchBot 見守りカメラ Plus 3MP](amazon:B0CR3WTRD4)
+- **とにかく安く**：[Tapo C200](amazon:B07YG7RNF2)
 - **おやつと猫向けの通知を使いたい（月額料金を払える）**：Furboネコカメラ
 
 関連記事：
