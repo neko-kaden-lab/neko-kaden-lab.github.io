@@ -3,7 +3,7 @@ title: 月額料金なしで使えるペットカメラ比較｜Tapo・SwitchBot
 slug: pet-camera-getsugaku-nashi
 description: 月額料金を払わずに猫を見守れるカメラを、無料でできること・有料プランで増えること・microSDカードに何日分録れるかで比べます。Tapo C200・C210・C220、SwitchBot、ATOM Cam Swingと、月額ありのFurboとの3年間の総額も計算します。
 date: 2026-12-01
-updated: 2026-12-23
+updated: 2026-12-24
 priceCheckedOn: "2026年12月1日"
 category: mimamori-rusuban
 type: comparison
@@ -195,6 +195,8 @@ Furboの定額パッケージは、Furboのサポートページで、Furboシ�
 | SD画質・データ量が少ないとき | 1MB | 約32,000分（約533時間） | 約22日 |
 
 ※データ量は映像の動きの多さで変わります。動いたときだけ録画する設定にすれば、同じカードでも長く残せます。
+
+カードの容量で何日分残るかは、[録画は何日分（無料の計算ページ・同じ運営者）](https://keisan-kobo.github.io/tools/rokuga-nissuu/)で出せます。（計算ページは、カードの容量の約90%を使える分として計算するので、上の表より少し短くなります）
 
 :::point ATOM Cam Swingは数日で上書きされる計算
 ATOM Cam Swingは対応するカードが最大32GBなので、HD画質で連続録画すると、計算上は数日で古い映像から上書きされます。1泊・2泊の留守番の映像を帰宅後に見返す用途なら足りる計算ですが、余裕は大きくありません。

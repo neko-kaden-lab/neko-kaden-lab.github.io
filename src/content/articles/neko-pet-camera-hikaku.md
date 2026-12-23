@@ -3,7 +3,7 @@ title: 猫の見守りカメラ（ペットカメラ）比較｜Furbo・Tapo・S
 slug: neko-pet-camera-hikaku
 description: 留守番中の猫を見守るカメラ5機種（Furboネコカメラ、Tapo C200・C210・C220、SwitchBot 見守りカメラ Plus 3MP）を、解像度・首振り・夜間撮影・録画方法・Wi-Fi・月額料金を含めた2年間の総額で比べます。
 date: 2026-12-01
-updated: 2026-12-23
+updated: 2026-12-24
 priceCheckedOn: "2026年12月1日"
 category: mimamori-rusuban
 type: comparison
@@ -167,6 +167,8 @@ flow:
 | Tapo C220 | microSD最大512GB（別売） | Tapo Care（任意） | クラウド保存など |
 | Tapo C200 | microSD最大512GB（別売） | Tapo Care（任意） | クラウド保存など |
 | SwitchBot Plus 3MP | microSD 8〜256GB | クラウド（30日間の無料体験あり） | 過去30日分のクラウド保存など |
+
+カードの容量で何日分残るかは、[録画は何日分（無料の計算ページ・同じ運営者）](https://keisan-kobo.github.io/tools/rokuga-nissuu/)で出せます。
 | Furboネコカメラ（定額パッケージ） | — | Furboシッター（**契約が前提**） | 自動録画履歴・AIスマート通知・シッターレポートなど |
 
 Furboの「プレミア定額パッケージ」は、Furboのサポートページで、サブスクリプション「Furboシッター」への登録を前提に本体を特別価格で提供する商品と説明されています。公式サイトの製品ページでは、Furboシッターは¥798/月（1年契約の場合は実質¥559/月）と表示されていました。
