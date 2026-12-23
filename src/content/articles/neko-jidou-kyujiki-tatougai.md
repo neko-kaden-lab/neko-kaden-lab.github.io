@@ -3,7 +3,7 @@ title: 猫2匹以上の自動給餌器の選び方｜2皿タイプ・1皿を2台
 slug: neko-jidou-kyujiki-tatougai
 description: 多頭飼いの自動給餌器を、2皿タイプ（pokopo twin・PETLIBRO 2皿カメラ）、1皿タイプを2台（エレコム PET-AF09WH）、首輪タグで猫を見分けるRFIDタイプ（PETLIBRO One RFID）の3つの方法で比較。量を分けられるか、盗み食いを防げるか、2匹分の費用、タンクの日数を整理します。
 date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-24
 priceCheckedOn: "2026年12月1日"
 category: feeder-water
 type: comparison
@@ -191,6 +191,8 @@ PETLIBRO One RFID（PLAF301）は、皿の前に来た猫の首輪タグを読�
 | PETLIBRO 2皿カメラ（2匹で1台） | 5L → 約1.7〜2.8kg（推定） | 約20〜34日 | 約13〜23日 | 約10〜17日 |
 | PETLIBRO One RFID（1匹に1台） | 3L → 約1.0〜1.7kg（推定） | 約25〜41日 | 約16〜27日 | 約12〜20日 |
 | エレコム PET-AF09WH（1匹に1台） | 約2.5kg（公表値） | 約62日 | 約41日 | 約31日 |
+
+自分のフードを量って計算するなら、[自動給餌器のフードは何日分（無料の計算ページ・同じ運営者）](https://keisan-kobo.github.io/tools/kyujiki-nannichi/)が使えます。計算ページは、1Lあたり330〜500gで計算しています。
 
 :::warning 日数は容量の目安
 日数はタンクの容量から見た目安で、この日数まで留守にできるという意味ではありません。フードの鮮度（PETLIBROはグローバル公式FAQで、2皿カメラ機の乾燥剤を15日ごとに交換するよう案内）や、故障・停電の可能性を考えると、長く家を空けるときは人に様子を見てもらう必要があります。
