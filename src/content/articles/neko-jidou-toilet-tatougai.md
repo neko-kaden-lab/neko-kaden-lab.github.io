@@ -3,7 +3,7 @@ title: 多頭飼いの自動トイレは何匹まで？メーカーの推奨頭�
 slug: neko-jidou-toilet-tatougai
 description: 猫2〜4匹で自動トイレを使うときの考え方を整理します。Litter-Robot 4・CATLINK SCOOPER PRO-X・Neakasa M1 Plus・PETKIT PURA MAX 2のメーカー推奨頭数、体重による個体識別の条件、ゴミ袋の交換回数、1台と2台の費用差を比べます。
 date: 2026-12-01
-updated: 2026-12-24
+updated: 2026-12-25
 priceCheckedOn: "2026年12月1日"
 category: auto-toilet
 type: comparison
@@ -340,6 +340,8 @@ CATLINKの場合、識別には約450g（取扱説明書では0.4kg以上）の�
 - **4匹を1台でまかないたい**：[Litter-Robot 4](amazon:B0H2FT6X2M)（公式の推奨頭数 最大4匹）
 - **3匹まで・頭数と識別の条件をはっきり知りたい**：[CATLINK SCOOPER PRO-X](amazon:B0BY7V3P4G)（最大3匹、体重差約450g）
 - **2台に分けたい・屋根のない形がよい**：[Neakasa M1 Plus](amazon:B0GK8S1G6N)（オープン型、4万円台前半）
+
+どの機種も、体重や月齢が条件に届かない子猫がいる間は自動運転を止めます。
 - **狭い場所に2台目を置きたい**：PETKIT PURA MAX 2（高さ55.2cm）。ただし正規販売店からの購入を確認
 
 関連記事：
